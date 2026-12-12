@@ -11,7 +11,7 @@
     <!-- Logging -->
     <PackageVersion Include="Serilog" Version="4.*" />
     <PackageVersion Include="Serilog.Sinks.Console" Version="6.*" />
-    <PackageVersion Include="Serilog.Sinks.File" Version="7.*" />
+    <PackageVersion Include="Serilog.Sinks.File" Version="8.*" />
     
     <!-- CLI Framework -->
     <PackageVersion Include="Spectre.Console.Cli" Version="0.57.2" />
